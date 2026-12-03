@@ -1,6 +1,6 @@
 ### Hi, I'm Hugo Ryberg 👋
 
-MSc in Economics from the Stockholm School of Economics (2026), working on
+MSc in Economics from the Stockholm School of Economics, working on
 household finance, asset pricing and computational economics.
 
 **📌 Featured: [Real Term Premia in Life-Cycle Portfolio Choice](https://github.com/42597hury/lifecycle_portfoliochoice)**
